@@ -37,3 +37,6 @@ This project is ready for Vercel.
 
 ---
 Built in a weekend. Better than Profound. 🗡️
+
+---
+*Contributions to this project were made by Gemini CLI.*
